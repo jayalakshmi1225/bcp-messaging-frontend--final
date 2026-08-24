@@ -1,0 +1,3 @@
+import React from "react";
+import {GlassCard} from "../components/UI";
+export default function Settings(){return <div><div className="hero-row"><p className="muted">Frontend configuration and environment information.</p></div><GlassCard><h3>Gateway configuration</h3><p className="muted">The React application sends requests through the Spring Cloud Gateway configured in <code>VITE_API_BASE_URL</code>.</p><div className="config-row"><span>API base URL</span><code>{import.meta.env.VITE_API_BASE_URL||"http://localhost:8080"}</code></div></GlassCard></div>}
